@@ -3,7 +3,7 @@ Licens för min bild som jag använder har jag inte tillstånd för, men jag fr�
 
 
 Utvärdering:
-Min utvärdering efter detta var att jag skuklle haft menyn längst hela hemsidan och att jag skulle lagt till kontakt uppgifter där. Färgen på hemsidan är nyanser av brun och dom tycker jag passar bra med varandra, möjligtvis att dom inte passar in med just Mästerkatten i stövlar men det fick bli så ändå. Tysnitt tog jag ett som jag tyckte såg bra ut från google fonts. 
+Min utvärdering efter detta var att jag skuklle haft menyn längst hela hemsidan och att jag skulle lagt till kontakt uppgifter där. Jag hade också gjort bilden i samma höjd som meny boxen och kanske gjort den lite mindre så att den är lika många pixlar hög som menyn. Färgen på hemsidan är nyanser av brun och dom tycker jag passar bra med varandra, möjligtvis att dom inte passar in med just Mästerkatten i stövlar men det fick bli så ändå. Tysnitt tog jag ett som jag tyckte såg bra ut från google fonts. 
 
 På validator.se får jag inga fel, däremot fick jag fel att jag hade skrivit  <bild class="bild"> så jag ändrade till <div class="bild">.
 På wave.webaim.org fick jag AIM score 10/10.
